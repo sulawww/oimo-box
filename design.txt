@@ -1,0 +1,20 @@
+Startup name: Oimo Box (oimo-box)
+One-line pitch: Fresh homemade boorsok, kattama, and samsa delivered hot across Bishkek in under 45 minutes.
+
+Row meaning:
+One row = one daily order batch for a specific Bishkek district and product (Nov 16 - Nov 29, 2026).
+
+Columns (6):
+1. date (text) - order date in YYYY-MM-DD format
+2. district (text) - delivery zone in Bishkek (Center, South Microdistricts, Polytech & Jal, Dordoi & North)
+3. product (text) - pastry SKU sold (Hot Boorsok 1kg, Kattama Pair, Samsa Box 6pcs, Kaymak & Boorsok Set)
+4. units_sold (number) - quantity of boxes/kg sold in that batch
+5. revenue_som (number) - gross order revenue in Kyrgyz som (KGS)
+6. refund_loss_som (number) - money refunded in som due to jar leaks, spoilage, or late/cold arrival
+
+Business question:
+Which pastry product and delivery district earn the highest net revenue in som after refunds, and where are we losing money?
+
+Secret problem:
+1) Kaymak & Boorsok Set leaks and spoils in transit, losing over half of its gross sales to refunds.
+2) Deliveries to Dordoi & North frequently arrive late and cold in traffic, causing heavy refund losses compared to Center.
