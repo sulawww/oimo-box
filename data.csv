@@ -1,0 +1,37 @@
+date,district,product,units_sold,revenue_som,refund_loss_som
+2026-11-16,Center,Hot Boorsok 1kg,4,1000,0
+2026-11-16,South Microdistricts,Samsa Box 6pcs,2,840,0
+2026-11-16,Polytech & Jal,Kattama Pair,3,540,0
+2026-11-17,Center,Kaymak & Boorsok Set,2,960,480
+2026-11-17,Dordoi & North,Hot Boorsok 1kg,3,750,250
+2026-11-17,South Microdistricts,Hot Boorsok 1kg,5,1250,0
+2026-11-18,Polytech & Jal,Samsa Box 6pcs,3,1260,0
+2026-11-18,Center,Kattama Pair,4,720,0
+2026-11-18,Dordoi & North,Kaymak & Boorsok Set,2,960,960
+2026-11-19,South Microdistricts,Kaymak & Boorsok Set,3,1440,480
+2026-11-19,Center,Hot Boorsok 1kg,6,1500,0
+2026-11-19,Polytech & Jal,Hot Boorsok 1kg,4,1000,0
+2026-11-20,Dordoi & North,Samsa Box 6pcs,3,1260,420
+2026-11-20,Center,Samsa Box 6pcs,4,1680,0
+2026-11-20,South Microdistricts,Kattama Pair,5,900,0
+2026-11-21,Center,Hot Boorsok 1kg,8,2000,0
+2026-11-21,Polytech & Jal,Kaymak & Boorsok Set,2,960,480
+2026-11-21,South Microdistricts,Samsa Box 6pcs,3,1260,0
+2026-11-22,Dordoi & North,Kattama Pair,4,720,0
+2026-11-23,Center,Hot Boorsok 1kg,5,1250,0
+2026-11-23,South Microdistricts,Kattama Pair,3,540,0
+2026-11-24,Polytech & Jal,Samsa Box 6pcs,2,840,0
+2026-11-24,Center,Kaymak & Boorsok Set,3,1440,960
+2026-11-24,Dordoi & North,Hot Boorsok 1kg,4,1000,250
+2026-11-25,South Microdistricts,Hot Boorsok 1kg,6,1500,0
+2026-11-25,Polytech & Jal,Kattama Pair,4,720,0
+2026-11-25,Center,Samsa Box 6pcs,5,2100,0
+2026-11-26,Dordoi & North,Samsa Box 6pcs,2,840,420
+2026-11-26,South Microdistricts,Kaymak & Boorsok Set,2,960,480
+2026-11-27,Center,Hot Boorsok 1kg,7,1750,0
+2026-11-27,Polytech & Jal,Hot Boorsok 1kg,3,750,0
+2026-11-27,Dordoi & North,Kaymak & Boorsok Set,2,960,960
+2026-11-28,South Microdistricts,Samsa Box 6pcs,4,1680,0
+2026-11-28,Center,Kattama Pair,5,900,0
+2026-11-29,Polytech & Jal,Kaymak & Boorsok Set,2,960,480
+2026-11-29,Center,Hot Boorsok 1kg,6,1500,0
