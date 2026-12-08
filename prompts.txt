@@ -1,0 +1,12 @@
+Prompt 1 (Generate realistic Bishkek data):
+Create data.csv with 36 rows for my Bishkek boorsok and pastry delivery startup "Oimo Box" using exact columns: date,district,product,units_sold,revenue_som,refund_loss_som. Use realistic Bishkek som prices (Hot Boorsok 1kg = 250 som, Kattama Pair = 180 som, Samsa Box 6pcs = 420 som, Kaymak & Boorsok Set = 480 som). Hide two problems in the numbers: (1) Kaymak & Boorsok Set leaks and spoils causing high refunds, and (2) Dordoi & North deliveries arrive late and cold causing frequent refunds.
+
+Prompt 2 (Fix data realism):
+For the 2026-11-22 Dordoi & North Kattama Pair order (row 19 of the dataset / line 20 of data.csv), set refund_loss_som to 0 so that Kattama Pair shows 0% loss and Dordoi & North has one successful morning order.
+
+Prompt 3 (Excel report, charts, and double alert):
+Write report.py that reads data.csv and saves:
+1. report.xlsx with sheets "Summary by Product", "Summary by District", and "Raw Orders". Include a header row, money columns labeled with "(som)", loss rate %, and a Grand Total row.
+2. chart.png showing stacked bars (net revenue + refund loss) per product, with a conclusion-driven title stating the top net sales share and worst loss rate.
+3. Bonus chart_districts.png showing net revenue vs late/cold losses by district with a conclusion-driven title.
+4. alerts.txt checking two rules: product loss rate > 20% and district loss rate > 25%.

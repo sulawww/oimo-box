@@ -1,0 +1,2 @@
+ALERT [Rule 1 - Product Spoilage/Packaging]: Kaymak & Boorsok Set had 5,280 som in refunds across 8 of 8 orders (61.1% loss rate, threshold > 20%) - replace kaymak container seal & switch to chilled thermal pouches!
+ALERT [Rule 2 - District Logistics Delay]: Dordoi & North lost 3,260 som across 6 of 7 orders (50.2% loss rate, threshold > 25%) - courier delays cause cold food; restrict zone to morning pre-orders or add thermal bags!
