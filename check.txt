@@ -1,0 +1,43 @@
+Manual Verification Check (Task 6)
+
+Check 1: Product "Kaymak & Boorsok Set" (Sheet: "Summary by Product" in report.xlsx)
+Matching rows in data.csv (header is line 1):
+- Line 5  (2026-11-17, Center):               units = 2, gross = 960 som,  refund = 480 som, net = 480 som
+- Line 10 (2026-11-18, Dordoi & North):       units = 2, gross = 960 som,  refund = 960 som, net = 0 som
+- Line 11 (2026-11-19, South Microdistricts): units = 3, gross = 1440 som, refund = 480 som, net = 960 som
+- Line 18 (2026-11-21, Polytech & Jal):       units = 2, gross = 960 som,  refund = 480 som, net = 480 som
+- Line 24 (2026-11-24, Center):               units = 3, gross = 1440 som, refund = 960 som, net = 480 som
+- Line 30 (2026-11-26, South Microdistricts): units = 2, gross = 960 som,  refund = 480 som, net = 480 som
+- Line 33 (2026-11-27, Dordoi & North):       units = 2, gross = 960 som,  refund = 960 som, net = 0 som
+- Line 36 (2026-11-29, Polytech & Jal):       units = 2, gross = 960 som,  refund = 480 som, net = 480 som
+
+Step-by-step arithmetic:
+- Orders count = 8
+- Units sold = 2 + 2 + 3 + 2 + 3 + 2 + 2 + 2 = 18
+- Gross revenue = 960 + 960 + 1440 + 960 + 1440 + 960 + 960 + 960 = 8,640 som
+- Refund loss = 480 + 960 + 480 + 480 + 960 + 480 + 960 + 480 = 5,280 som
+- Net revenue = 8,640 - 5,280 = 3,360 som
+- Loss rate = 5,280 / 8,640 * 100 = 61.11% -> 61.1%
+
+Comparison with report.xlsx:
+Excel reports: Orders = 8, Units Sold = 18, Gross Revenue = 8,640 som, Refund Loss = 5,280 som, Net Revenue = 3,360 som, Loss Rate = 61.1%.
+Result: MATCHES 100%.
+
+Check 2 (Optional extra check): District "Dordoi & North" (Sheet: "Summary by District" in report.xlsx)
+Matching rows in data.csv:
+- Line 6  (2026-11-17, Hot Boorsok 1kg):      gross = 750 som,  refund = 250 som, net = 500 som
+- Line 10 (2026-11-18, Kaymak & Boorsok Set): gross = 960 som,  refund = 960 som, net = 0 som
+- Line 14 (2026-11-20, Samsa Box 6pcs):       gross = 1260 som, refund = 420 som, net = 840 som
+- Line 20 (2026-11-22, Kattama Pair):         gross = 720 som,  refund = 0 som,   net = 720 som
+- Line 25 (2026-11-24, Hot Boorsok 1kg):      gross = 1000 som, refund = 250 som, net = 750 som
+- Line 29 (2026-11-26, Samsa Box 6pcs):       gross = 840 som,  refund = 420 som, net = 420 som
+- Line 33 (2026-11-27, Kaymak & Boorsok Set): gross = 960 som,  refund = 960 som, net = 0 som
+
+Step-by-step arithmetic:
+- Gross revenue = 750 + 960 + 1260 + 720 + 1000 + 840 + 960 = 6,490 som
+- Refund loss = 250 + 960 + 420 + 0 + 250 + 420 + 960 = 3,260 som
+- Net revenue = 6,490 - 3,260 = 3,230 som
+
+Comparison with report.xlsx:
+Excel reports Gross Revenue = 6,490 som, Refund Loss = 3,260 som, Net Revenue = 3,230 som, Loss Rate = 50.2%.
+Result: MATCHES 100%.
